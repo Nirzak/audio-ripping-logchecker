@@ -1,6 +1,6 @@
 module github.com/Nirzak/audio-ripping-logchecker
 
-go 1.25.0
+go 1.27.5
 
 require (
 	github.com/Nirzak/logchecker-go v1.15.2
