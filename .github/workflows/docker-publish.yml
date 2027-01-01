@@ -1,6 +1,9 @@
 name: Build and Push Docker Image to GHCR
 
 on:
+  push:
+    tags:
+      - 'v*'
   workflow_dispatch:
 
 env:
