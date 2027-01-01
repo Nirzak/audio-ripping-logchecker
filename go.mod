@@ -10,6 +10,6 @@ require (
 require (
 	github.com/Nirzak/eac-logchecker v1.0.1 // indirect
 	github.com/Nirzak/xld-logchecker v1.0.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
